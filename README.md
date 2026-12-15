@@ -1,7 +1,7 @@
 # Hi 👋 I am Vansh Patel
 
 ## 👤 About Me :
-A passionate Fullstack Web Developer focused on building responsive , user-friendly, and scalable web applications. I enjoy turning ideas into real-world projects using modern web technologies.  
+Intern at @wemakeplayables specializing in JavaScript game development. Experienced in crafting responsive, interactive 2D web playables with Phaser and CreateJS.  
 
 IronMan Of Javascript World 🤖
 
